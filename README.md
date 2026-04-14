@@ -1,5 +1,6 @@
 Nicholas Monickoraja - w2087567
 5COSC022W Client-Server Architectures Coursework
+Video: https://drive.google.com/file/d/1NNUox4VkAqTbXCzXuUPMVLWVztsOfONu/view?usp=sharing
 
 Smart Campus Sensor and Room Management API
 
